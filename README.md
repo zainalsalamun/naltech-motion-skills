@@ -40,35 +40,40 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 
 <table>
   <tr>
-    <td align="center" width="38%">
-      <img src="docs/showcase/preview-kartun-podcast.gif" alt="Preview Kartun Podcast 9:16 Lip-Sync" width="260" /><br />
-      <strong>Kartun Podcast 9:16 Lip-Sync</strong><br />
-      <sub>1080x1920 · 30fps · Cutaway Props &amp; Word Captions</sub>
+    <td align="center" width="26%">
+      <img src="docs/showcase/preview-kartun-podcast.gif" alt="Preview Kartun Podcast 9:16 Lip-Sync" width="220" /><br />
+      <strong>Kartun Podcast 9:16</strong><br />
+      <sub>Lip-Sync Suara Asli &amp; Cutaway Komik</sub>
     </td>
-    <td align="center" width="62%">
-      <img src="docs/showcase/preview-explainer-3d.gif" alt="Preview Explainer 3D Editorial 16:9" width="520" /><br />
+    <td align="center" width="26%">
+      <img src="docs/showcase/preview-motion-pro.gif" alt="Preview Kinetic Motion Pro 9:16" width="220" /><br />
+      <strong>Kinetic Motion Pro 9:16</strong><br />
+      <sub>Kurva Animasi + Voiceover &amp; SFX</sub>
+    </td>
+    <td align="center" width="48%">
+      <img src="docs/showcase/preview-explainer-3d.gif" alt="Preview Explainer 3D Editorial 16:9" width="440" /><br />
       <strong>Explainer 3D Editorial (16:9)</strong><br />
-      <sub>1920x1080 · 30fps · Monolith, Timeline &amp; Lower-Third</sub>
+      <sub>Kamera 3D, Timeline Rail &amp; Lower-Third</sub>
     </td>
   </tr>
 </table>
 
-### Storyboard Hasil 01 — Kartun Podcast 9:16 Lip-Sync
+### Storyboard Hasil 01 — Kartun Podcast 9:16 Lip-Sync (Bersuara)
 
 ![Storyboard Kartun Podcast 9:16](docs/showcase/01-kartun-podcast-storyboard.png)
 
-### Storyboard Hasil 02 — Explainer 3D Editorial
-
-![Storyboard Explainer 3D Editorial](docs/showcase/02-explainer-3d-storyboard.png)
-
-### Storyboard Hasil 03 — Kinetic Motion Pro
+### Storyboard Hasil 02 — Kinetic Motion Pro (Kurva Data + Voiceover)
 
 ![Storyboard Kinetic Motion Pro](docs/showcase/03-motion-pro-storyboard.png)
 
-### File Contoh Output `.MP4` & Demo Interaktif
-- **Kartun Podcast 9:16 (MP4 + AAC 48kHz):** [`examples/outputs/kartun-podcast-9x16.mp4`](examples/outputs/kartun-podcast-9x16.mp4)
-- **Kinetic Motion Pro 9:16 (MP4 + AAC 48kHz):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4)
-- **Explainer 3D Editorial 16:9 (MP4 + AAC 48kHz):** [`examples/outputs/explainer-3d-16x9.mp4`](examples/outputs/explainer-3d-16x9.mp4)
+### Storyboard Hasil 03 — Explainer 3D Editorial (Koridor 3D Three.js)
+
+![Storyboard Explainer 3D Editorial](docs/showcase/02-explainer-3d-storyboard.png)
+
+### File Contoh Output `.MP4` (Lengkap Audio / Voiceover + SFX) & Demo Interaktif
+- **Kartun Podcast 9:16 (33d · Suara Podcast Asli + SFX + Lip-Sync):** [`examples/outputs/kartun-podcast-9x16.mp4`](examples/outputs/kartun-podcast-9x16.mp4) (`2.2 MB`)
+- **Kinetic Motion Pro 9:16 (31d · Dunning-Kruger + Voiceover ID + SFX):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4) (`2.0 MB`)
+- **Explainer 3D Editorial 16:9 (29d · Three.js 3D + Bass/Whoosh SFX):** [`examples/outputs/explainer-3d-16x9.mp4`](examples/outputs/explainer-3d-16x9.mp4) (`2.6 MB`)
 - **Demo 1-File HTML Canvas Siap Buka di Browser:** [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) (double-click langsung di Chrome/Safari tanpa install dependency!)
 
 ---
