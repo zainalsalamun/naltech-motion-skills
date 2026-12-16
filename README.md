@@ -6,8 +6,19 @@ Open-source **Agent Skills** (mengikuti standar modular [Agent Skills / `remotio
 
 Gratis 100% (lisensi MIT) dan kompatibel dengan **Claude Code**, **Cursor**, **Antigravity**, **OpenAI Codex**, serta agent IDE lain yang mendukung format `SKILL.md`.
 
-> **Mau langsung coba bikin video di browser tanpa install CLI?**  
-> Coba versi web-nya gratis (tanpa login) di **[animasi.naltech.web.id](https://animasi.naltech.web.id)**.
+## Free vs Pro
+
+**Mulai gratis.** Ekstrak ZIP dan buka [demo HTML](examples/demo-motion-starter.html) di browser. Kalau ingin mengubah kode, lanjutkan ke panduan instalasi di bawah.
+
+| Pilihan | Cocok kalau kamu ingin… | Yang kamu dapat |
+| --- | --- | --- |
+| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 6 modul, demo HTML, 3 contoh JSON dan 3 video referensi. Kode berlisensi MIT. |
+| [Studio web gratis](https://animasi.naltech.web.id) | Mencoba editor visual tanpa menyiapkan proyek kode | 3 ekspor untuk mencoba alur kerja di browser. |
+| **Studio Pro Lifetime** | Membuat video rutin dengan identitas brand sendiri | Ekspor MP4 Full HD tanpa batas dan tanpa watermark, plus Brand Kit. **Rp29.000 sekali bayar.** |
+
+Batas tiga ekspor hanya berlaku di studio web gratis. Kamu tetap bisa menggunakan dan memodifikasi kode MIT tanpa membeli Pro. Biaya coding agent mengikuti layanan yang kamu pilih.
+
+**Pilih Studio Pro Lifetime** · [Beli di Lynk](https://lynk.id/zainalsalamun/jojlqpok5dyn) · [Beli di Clicky](https://clicky.id/zainalsalamun/animasi-naltech-pro-lifetime-studio-video-kartun-podcast-916-lipsync-motion-pro-3d-di-browser)
 
 ---
 
@@ -136,11 +147,15 @@ Lihat juga contoh skema JSON siap pakai di folder [`examples/`](examples/).
 
 ---
 
-## Coba Versi Web Siap Pakai
+## Kit untuk proyek khusus
 
-Kalau mau langsung pakai editor visualnya di browser tanpa setup project kode:
-- **Live Web Studio (Gratis 3x Export):** [https://animasi.naltech.web.id](https://animasi.naltech.web.id)
-- **Katalog Karya & Tools Naltech:** [https://lynk.id/zainalsalamun](https://lynk.id/zainalsalamun)
+Sudah bekerja dengan coding agent? Pilih sesuai hasil yang kamu butuhkan. Ketiga kit ini dijual terpisah dari Studio Pro dan berisi alat produksi, bukan jasa pembuatan video.
+
+- **AI Podcast Cartoon Animator · Rp39.000** — Ubah audio podcast menjadi kartun vertikal dengan karakter kustom dan lip-sync. [Lynk](https://lynk.id/zainalsalamun/o1050rmp1dmg) · [Clicky](https://clicky.id/zainalsalamun/ai-podcast-cartoon-animator-skill-agent-rig-animasi-916-custom-karakter)
+- **Kartun 3D & Berita Tech 3D · Rp55.000** — Buat cerita diorama atau penjelasan teknologi dalam format 3D. [Lynk](https://lynk.id/zainalsalamun/2m7ly0zxyo6g) · [Clicky](https://clicky.id/zainalsalamun/paket-video-3d-explainer-kartun-diorama-threejs-remotion)
+- **Remotion Motion Pro · Rp55.000** — Mulai dari empat template TSX, cek proyek dengan linter dan tambahkan efek suara. [Lynk](https://lynk.id/zainalsalamun/j46d6yy5nj0k) · [Clicky](https://clicky.id/zainalsalamun/remotion-motion-pro-agency-skill-linter-4-template-sfx-engine)
+
+Harga mengikuti halaman produk saat checkout.
 
 ---
 
