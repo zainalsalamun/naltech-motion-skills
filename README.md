@@ -12,7 +12,7 @@ Gratis 100% (lisensi MIT) dan kompatibel dengan **Claude Code**, **Cursor**, **A
 
 | Pilihan | Cocok kalau kamu ingin… | Yang kamu dapat |
 | --- | --- | --- |
-| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 6 modul, demo HTML, 3 contoh JSON dan 3 video referensi. Kode berlisensi MIT. |
+| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 7 modul (termasuk Anti-AI-Slop), demo HTML, 3 contoh JSON dan 3 video referensi. Kode berlisensi MIT. |
 | [Studio web gratis](https://animasi.naltech.web.id) | Mencoba editor visual tanpa menyiapkan proyek kode | 3 ekspor untuk mencoba alur kerja di browser. |
 | **Studio Pro Lifetime** | Membuat video rutin dengan identitas brand sendiri | Ekspor MP4 Full HD tanpa batas dan tanpa watermark, plus Brand Kit. **Rp29.000 sekali bayar.** |
 
@@ -59,7 +59,7 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
     <td align="center" width="26%">
       <img src="docs/showcase/preview-motion-pro.gif" alt="Preview Kinetic Motion Pro 9:16" width="220" /><br />
       <strong>Kinetic Motion Pro 9:16</strong><br />
-      <sub>Kurva Animasi + Voiceover &amp; SFX</sub>
+      <sub>Editorial Type, 3D Terminal &amp; Voiceover</sub>
     </td>
     <td align="center" width="48%">
       <img src="docs/showcase/preview-explainer-3d.gif" alt="Preview Explainer 3D Editorial 16:9" width="440" /><br />
@@ -73,7 +73,7 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 
 ![Storyboard Kartun Podcast 9:16](docs/showcase/01-kartun-podcast-storyboard.png)
 
-### Storyboard Hasil 02 — Kinetic Motion Pro (Kurva Data + Voiceover)
+### Storyboard Hasil 02 — Kinetic Motion Pro (Editorial Typography + 3D SaaS Chart)
 
 ![Storyboard Kinetic Motion Pro](docs/showcase/03-motion-pro-storyboard.png)
 
@@ -83,7 +83,7 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 
 ### File Contoh Output `.MP4` (Lengkap Audio / Voiceover + SFX) & Demo Interaktif
 - **Kartun Podcast 9:16 (33d · Suara Podcast Asli + SFX + Lip-Sync):** [`examples/outputs/kartun-podcast-9x16.mp4`](examples/outputs/kartun-podcast-9x16.mp4) (`2.2 MB`)
-- **Kinetic Motion Pro 9:16 (31d · Dunning-Kruger + Voiceover ID + SFX):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4) (`2.0 MB`)
+- **Kinetic Motion Pro 9:16 (12d · Editorial Type, 3D Terminal &amp; Voiceover ID):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4) (`1.4 MB`)
 - **Explainer 3D Editorial 16:9 (29d · Three.js 3D + Bass/Whoosh SFX):** [`examples/outputs/explainer-3d-16x9.mp4`](examples/outputs/explainer-3d-16x9.mp4) (`2.6 MB`)
 - **Demo 1-File HTML Canvas Siap Buka di Browser:** [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) (double-click langsung di Chrome/Safari tanpa install dependency!)
 
@@ -98,6 +98,7 @@ skills/
 └── naltech-motion-skills/
     ├── SKILL.md                           # Entry point & router aturan
     └── rules/
+        ├── anti-ai-slop.md                # Wajib: palet Swiss Editorial, bebas neon slop & anti-PPT
         ├── motion-choreography.md         # Easing, spring physics, 6 template kinetic, anti-slop
         ├── cartoon-podcast-9x16.md        # Safe-zone 9:16, rig karakter, 4 viseme lip-sync, cutaway
         ├── explainer-3d-editorial.md      # Panggung Monolith, Timeline, Compare & lower-third
@@ -108,6 +109,7 @@ skills/
 
 | Rule File | Fokus Utama |
 |---|---|
+| [`anti-ai-slop.md`](skills/naltech-motion-skills/rules/anti-ai-slop.md) | **Wajib di semua format:** larangan gradasi neon cyan/ungu, palet Swiss Editorial, kontras AA, & gaya bahasa natural |
 | [`motion-choreography.md`](skills/naltech-motion-skills/rules/motion-choreography.md) | Kurva gerak (`easeOutExpo`, `easeOutBack`), stagger hierarchy, dan 6 template promo/edukasi |
 | [`cartoon-podcast-9x16.md`](skills/naltech-motion-skills/rules/cartoon-podcast-9x16.md) | Koordinat safe-zone TikTok/Reels, karakter vektor modular, dan pemetaan mulut lip-sync 30fps |
 | [`explainer-3d-editorial.md`](skills/naltech-motion-skills/rules/explainer-3d-editorial.md) | Panggung perspektif 3D editorial, parallax ringan, dan broadcast lower-third |
@@ -156,6 +158,8 @@ Sudah bekerja dengan coding agent? Pilih sesuai hasil yang kamu butuhkan. Ketiga
 - **Remotion Motion Pro · Rp55.000** — Mulai dari empat template TSX, cek proyek dengan linter dan tambahkan efek suara. [Lynk](https://lynk.id/zainalsalamun/j46d6yy5nj0k) · [Clicky](https://clicky.id/zainalsalamun/remotion-motion-pro-agency-skill-linter-4-template-sfx-engine)
 
 Harga mengikuti halaman produk saat checkout.
+- **Katalog Kit & Produk Digital Naltech Lainnya (CV ATS, AI Clipper, Source Code):** [https://lynk.id/zainalsalamun](https://lynk.id/zainalsalamun)
+- **Butuh Jasa Pembuatan Video Animasi / Custom App untuk Brand?** Hubungi via Instagram/Threads `@zainal.salamun` / `@naltech.ai`.
 
 ---
 

@@ -1,9 +1,9 @@
 ---
 name: naltech-motion-skills
-description: Open-source Agent Skill for building cinematic motion graphics, 9:16 lip-sync cartoon podcast shorts, and 3D editorial explainer videos in code (Remotion, HTML Canvas, GSAP, Three.js, and local WebCodecs MP4 + AAC 48kHz audio export). Trigger whenever creating programmatic promo videos, animated podcast clips, kinetic typography reels, or browser-rendered MP4 video tools.
+description: Open-source Agent Skill with built-in Anti-AI-Slop design standards for building cinematic motion graphics, 9:16 lip-sync cartoon podcast shorts, and 3D editorial explainer videos in code (Remotion, HTML Canvas, GSAP, Three.js, and local WebCodecs MP4 + AAC 48kHz audio export). Trigger whenever creating programmatic promo videos, animated podcast clips, kinetic typography reels, or browser-rendered MP4 video tools.
 metadata:
   author: zainalsalamun
-  version: "1.0.0"
+  version: "1.1.0"
   homepage: "https://animasi.naltech.web.id"
 ---
 
@@ -25,6 +25,7 @@ Read only the rule files relevant to the current task:
 
 | Task / Format | Rule File to Load |
 |---|---|
+| **MANDATORY (All tasks):** Anti-AI-Slop palette, typography, motion & copywriting standards | [rules/anti-ai-slop.md](rules/anti-ai-slop.md) |
 | Kinetic motion graphics, spring physics, beat-sync, avoiding slide-deck slop | [rules/motion-choreography.md](rules/motion-choreography.md) |
 | 9:16 Cartoon Podcast shorts, safe-zones, character rigs, comic cutaway props | [rules/cartoon-podcast-9x16.md](rules/cartoon-podcast-9x16.md) |
 | 3D Editorial Explainer stages (Monolith, Timeline, Comparison, lower-third) | [rules/explainer-3d-editorial.md](rules/explainer-3d-editorial.md) |
@@ -37,5 +38,5 @@ Read only the rule files relevant to the current task:
 1. **Deterministic Time Driving (`renderFrame(t)`)**: Every visual element must be a pure function of timestamp `t` (seconds) or frame index `f` at `30fps`. Never depend on `Date.now()` or CSS animations during export.
 2. **Real Audio Always Included**: Silent exports feel broken. Mix voiceover (user MP3/WAV or TTS) with subtle royalty-free synthesized BGM and beat-aligned SFX at `48kHz` stereo before muxing.
 3. **Platform Safe-Zones**: For `9:16` (`1080x1920`), keep headlines below `y = 220px`, captions above `y = 1480px`, and clear the right `140px` TikTok/Reels action rail.
-4. **Clean Editorial Palette (Zero AI Slop)**: Pick one disciplined dark or light base, one high-contrast accent, and zero muddled multi-stop neon gradients.
+4. **Clean Editorial Palette (Zero AI Slop)**: Always enforce [rules/anti-ai-slop.md](rules/anti-ai-slop.md) — pick one disciplined dark or light base (Swiss Ivory or Matte Obsidian), one high-contrast accent, and zero neon cyan/purple gradients.
 5. **Verify Rendered Frames**: Always inspect rendered keyframe stills and verify audio stream presence before declaring a video done.
