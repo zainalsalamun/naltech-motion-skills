@@ -85,7 +85,7 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 ![Storyboard Explainer 3D Editorial](docs/showcase/02-explainer-3d-storyboard.png)
 
 ### File Contoh Output `.MP4` (Lengkap Audio / Voiceover + SFX) & Demo Interaktif
-- **Rangkuman Semua Demo + Simulasi Install (31d · Gabungan Motion, Kartun & 3D):** [`examples/outputs/showcase-rangkuman-9x16.mp4`](examples/outputs/showcase-rangkuman-9x16.mp4)
+- **Rangkuman 5 Gaya Video + Repo Outro (34d · 3D Diorama, Berita Tech 3D, Coding Motion, Kartun Komedi Podcast &amp; SaaS Launch):** [`examples/outputs/showcase-rangkuman-9x16.mp4`](examples/outputs/showcase-rangkuman-9x16.mp4) (`3.0 MB`)
 - **Kartun Podcast 9:16 (33d · Suara Podcast Asli + SFX + Lip-Sync):** [`examples/outputs/kartun-podcast-9x16.mp4`](examples/outputs/kartun-podcast-9x16.mp4) (`2.2 MB`)
 - **Kinetic Motion Pro 9:16 (12d · Editorial Type, 3D Terminal &amp; Voiceover ID):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4) (`1.4 MB`)
 - **Explainer 3D Editorial 16:9 (29d · Three.js 3D + Bass/Whoosh SFX):** [`examples/outputs/explainer-3d-16x9.mp4`](examples/outputs/explainer-3d-16x9.mp4) (`2.6 MB`)
