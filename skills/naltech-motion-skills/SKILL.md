@@ -5,6 +5,7 @@ metadata:
   author: zainalsalamun
   version: "1.1.0"
   homepage: "https://animasi.naltech.web.id"
+  compatibility: "Claude Code, OpenAI Codex, Antigravity, Cursor"
 ---
 
 # Naltech Motion Skills — Agent Skill
