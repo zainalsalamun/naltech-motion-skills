@@ -123,33 +123,125 @@ skills/
 
 ---
 
-## Contoh Prompt Setelah Install
+## Tutorial Lengkap: Dari Nol Sampai Jadi `.MP4`
 
-Setelah skill terpasang di Claude Code / Cursor / Antigravity, kamu tinggal tulis prompt seperti ini:
+Ikuti 4 langkah ini kalau baru pertama kali pakai skill ini supaya hasilnya langsung keluar berupa **file `.mp4` bersuara**, bukan sekadar potongan kode.
 
-**1. Bikin Klip Kartun Podcast 9:16:**
+### Prasyarat Minimal di Komputer
+- **Coding AI Agent** yang terpasang (pilih salah satu: Claude Code, OpenAI Codex, Antigravity IDE, atau Cursor).
+- **Node.js `>= 18`** (untuk perintah `npx skills` dan/atau Remotion).
+- **FFmpeg** di terminal (`brew install ffmpeg` di macOS, atau `winget install Gyan.FFmpeg` di Windows) — dibutuhkan kalau ingin AI agent langsung merender video `.mp4` lokal + audio `48kHz`.
+- *(Opsional untuk mode tanpa render terminal)*: Browser Chrome/Edge terbaru jika hanya ingin pakai export `.mp4` langsung dari HTML Canvas (`WebCodecs`).
+
+### Langkah 1 — Buat Folder Proyek & Pasang Skill
+```bash
+mkdir proyek-video-saya && cd proyek-video-saya
+npx skills add zainalsalamun/naltech-motion-skills
+```
+*(Kalau pakai file audio sendiri seperti potongan rekaman podcast, salin juga file `audio.mp3` / `audio.wav` ke dalam folder `proyek-video-saya/` tersebut.)*
+
+### Langkah 2 — Buka Coding AI Agent di Folder Itu
+Buka folder `proyek-video-saya/` lewat salah satu agent favoritmu:
+- **Claude Code:** jalankan `claude` di terminal folder tersebut.
+- **OpenAI Codex:** jalankan `codex` di terminal folder tersebut.
+- **Cursor / Antigravity IDE:** *Open Folder* `proyek-video-saya`, lalu buka panel Chat/Agent.
+
+### Langkah 3 — Copas Salah Satu Prompt Siap Pakai di Bawah
+Ganti bagian di dalam tanda `[KURUNG_SIKU]` sesuai kebutuhanmu, lalu kirim ke agent.
+
+Agent akan otomatis:
+1. Membaca `SKILL.md` + `rules/anti-ai-slop.md` + rule format video yang dipilih.
+2. Menyiapkan audio voiceover/BGM/SFX `48kHz` (atau membaca file `.mp3`/`.wav` milikmu).
+3. Membuat kode animasi deterministik (`30fps`) sekaligus **merender hasil akhirnya ke `./out/<nama>.mp4`**.
+4. Mengecek 3 frame kunci (awal, tengah, akhir) agar tidak ada teks terpotong sebelum bilang selesai.
+
+### Langkah 4 — Cek Hasil & Minta Revisi Cepat
+File videomu ada di folder `./out/`. Kalau ada bagian yang kurang pas, kamu tidak perlu ngoding manual — cukup suruh agent revisi per detik:
 ```text
-Pakai skill naltech-motion-skills, buatkan klip Kartun Podcast 9:16 berdurasi 12 detik tentang
-"tips kerja remote biar nggak burnout". Pakai 2 karakter (host pakai peci, tamu pakai headphone),
-tambahkan properti cutaway kopi & laptop, caption sorotan per kata di safe-zone TikTok, dan
-audio BGM ringan 48kHz.
+Di out/video.mp4 bagian detik 0:06 teks judulnya terlalu panjang dan nabrak badge.
+Persingkat jadi maksimal 6 kata, tambah jeda 0.3 detik sebelum pindah scene,
+lalu render ulang ke out/video-v2.mp4.
 ```
 
-**2. Bikin Video Promo Kinetic Motion:**
+---
+
+## Prompt Siap Pakai (Tinggal Copas)
+
+Setiap prompt di bawah sudah dirancang mengikuti standar **Anti-AI-Slop** dan memaksa agent mengeluarkan file `.mp4` siap upload.
+
+### 1. Kartun Podcast 9:16 (Pakai File Audio Sendiri)
+> Cocok kalau kamu sudah punya potongan audio podcast (`podcast.mp3` / `podcast.wav`) di folder proyek.
+
 ```text
-Pakai skill naltech-motion-skills, buatkan video promo kinetic typography 9:16 berdurasi 6 detik
-dengan gaya Promo Diskon untuk produk "Template Keuangan UMKM", palet gelap navy + biru elektrik,
-hindari tampilan kaku seperti slide PowerPoint, dan export MP4 + audio.
+Pakai skill naltech-motion-skills.
+Buatkan video Kartun Podcast 9:16 (1080x1920, 30fps) dari file audio lokal "./[podcast.mp3]".
+
+Detail karakter & gaya:
+- 2 karakter kartun di meja podcast: Host kiri ([pria berkacamata & peci, hoodie obsidian]) dan Tamu kanan ([wanita berhijab / rambut bob, blazer kasual]).
+- Aktifkan lip-sync 4 level dari RMS envelope audio asli dan fokus zoom halus ke pembicara yang sedang bicara.
+- Tambahkan properti cutaway komik di area atas setiap pergantian ide (misalnya: [kopi es, grafik naik, dompet, laptop]).
+- Tambahkan caption kata-per-kata di safe-zone TikTok/Reels (y: 1260-1560) dan handle "@[username_kamu]".
+- Terapkan rules/anti-ai-slop.md, render sampai selesai menjadi "./out/kartun-podcast.mp4" (H.264 + AAC 48kHz), lalu cek frame awal, tengah, dan akhir.
 ```
 
-**3. Bikin Explainer 3D Editorial 16:9:**
+### 2. Kartun Podcast 9:16 (Tanpa Rekaman — Auto Voiceover)
+> Cocok kalau tidak punya rekaman suara dan ingin agent buatkan naskah + TTS otomatis.
+
 ```text
-Pakai skill naltech-motion-skills, buatkan video Explainer 3D Editorial 16:9 (3 scene: Monolith,
-Timeline, dan Banding 2 Sisi) yang menjelaskan perbedaan render video cloud vs render lokal
-WebCodecs di browser lengkap dengan lower-third.
+Pakai skill naltech-motion-skills.
+Buatkan video edukasi/komedi Kartun Podcast 9:16 berdurasi [15] detik tentang "[kesalahan freelancer pemula saat bikin kontrak]".
+
+Instruksi lengkap:
+- Tulis dialog singkat 2 karakter (Host & Tamu, maksimal 10 kata per ketukan, bahasa Indonesia santai & natural tanpa kalimat AI).
+- Buat file audio voiceover terlebih dahulu (pakai TTS lokal seperti edge-tts atau audio narasi yang tersedia) + campur BGM tipis (gain 0.14) dan SFX whoosh/pop di tiap pergantian beat (48kHz stereo).
+- Sinkronkan gerakan mulut karakter dengan audio voiceover tersebut, tambah 2 ilustrasi properti komik, dan caption sorotan kata.
+- Terapkan rules/anti-ai-slop.md, export langsung jadi "./out/podcast-auto.mp4", lalu verifikasi stream video + audio dan cek keyframe visualnya.
 ```
 
-Lihat juga contoh skema JSON siap pakai di folder [`examples/`](examples/).
+### 3. Kinetic Motion Promo 9:16 (Swiss Editorial Anti-Slop)
+> Cocok untuk promo produk digital, event, atau konten edukasi cepat bergaya majalah modern.
+
+```text
+Pakai skill naltech-motion-skills.
+Buatkan video promo Kinetic Typography 9:16 berdurasi [12] detik untuk "[Template Keuangan UMKM]".
+
+Spesifikasi desain & gerak:
+- Palet Swiss Editorial Paper (#F6F5F0 ivory, kartu #FFFFFF, teks utama #0D1117, aksen cobalt #0A58DE) — dilarang keras pakai gradasi neon cyan/ungu atau tampilan slide PowerPoint.
+- Susun 4 beat berirama: Hook headline (masked reveal) -> Counter metrik ([2 jam -> 5 menit]) -> 3 poin fitur berurutan -> Promo Price Plate (harga coret [Rp99.000] jadi [Rp29.000] + CTA "[Link di Bio]").
+- Pakai eased motion (easeOutExpo / easeOutBack) + micro-drift agar frame selalu terasa hidup.
+- Tambahkan audio voiceover / BGM ritmis + SFX transisi 48kHz, lalu render ke "./out/promo-kinetic.mp4" dan lakukan visual QA checklist.
+```
+
+### 4. Explainer 3D Editorial (16:9 YouTube atau 9:16 Reels)
+> Cocok untuk berita teknologi, bedah kasus, atau penjelasan konsep kompleks dengan panggung 3D.
+
+```text
+Pakai skill naltech-motion-skills.
+Buatkan video Explainer 3D Editorial rasio [16:9 / 9:16] berdurasi [20] detik tentang "[Kenapa Render Video Lokal WebCodecs Lebih Hemat dari Cloud GPU]".
+
+Struktur adegan:
+- Scene 1 (Monolith 3D): Masalah utama dengan metrik pembuka besar di atas panggung perspektif gelap Obsidian (#0D1117).
+- Scene 2 (Timeline 3D): 3 langkah solusi ([01 Audio First], [02 Frame Render], [03 Muxing MP4]) masuk bertahap dengan parallax kamera halus.
+- Scene 3 (Compare 2 Sisi): Perbandingan langsung "[Cloud Render: Antre & Berbayar]" vs "[WebCodecs Lokal: Instan & Rp0]".
+- Wajib sertakan broadcast lower-third di tiap scene, voiceover + SFX bass/whoosh 48kHz, dan watermark "@[username_kamu]".
+- Render final menjadi "./out/explainer-3d.mp4" dan cek 3 keyframe hasil render.
+```
+
+### 5. SaaS / App Launch Demo 9:16 (Terminal + Metrik)
+> Cocok untuk pamer proyek coding, CLI tool, atau peluncuran aplikasi web.
+
+```text
+Pakai skill naltech-motion-skills.
+Buatkan video SaaS Product Launch 9:16 berdurasi [14] detik untuk memperkenalkan "[NamaApp — Deskripsi singkat 1 kalimat]".
+
+Alur visual:
+- Hook pembuka dengan palet Obsidian Newsroom (#0D1117 + surface #161B22 + aksen #0A58DE), nol neon glow berlebihan.
+- Simulasi terminal / kode dengan animasi mengetik perintah "[npx nama-command]" lalu transisi ke UI preview dengan kursor mengeklik tombol aksi utama.
+- Tampilkan lonjakan angka metrik tabular ("[Latency 184 ms -> 41 ms]" atau "[Skor 28% -> 92%]") dan tutup dengan kartu CTA domain/GitHub repo.
+- Mix dengan BGM modern + SFX click/chime 48kHz, render tuntas ke "./out/launch-demo.mp4", lalu jalankan audit visual QA.
+```
+
+> Lihat juga referensi struktur data JSON dan starter HTML di folder [`examples/`](examples/) ([`demo-motion-starter.html`](examples/demo-motion-starter.html), [`kartun-podcast-episode.json`](examples/kartun-podcast-episode.json), [`motion-promo-brief.json`](examples/motion-promo-brief.json), dan [`explainer-3d-storyboard.json`](examples/explainer-3d-storyboard.json)).
 
 ---
 

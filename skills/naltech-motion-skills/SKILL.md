@@ -41,3 +41,16 @@ Read only the rule files relevant to the current task:
 3. **Platform Safe-Zones**: For `9:16` (`1080x1920`), keep headlines below `y = 220px`, captions above `y = 1480px`, and clear the right `140px` TikTok/Reels action rail.
 4. **Clean Editorial Palette (Zero AI Slop)**: Always enforce [rules/anti-ai-slop.md](rules/anti-ai-slop.md) — pick one disciplined dark or light base (Swiss Ivory or Matte Obsidian), one high-contrast accent, and zero neon cyan/purple gradients.
 5. **Verify Rendered Frames**: Always inspect rendered keyframe stills and verify audio stream presence before declaring a video done.
+
+## End-to-End Execution Pipeline (0 -> Verified `.MP4`)
+
+When the user asks you to create a video (rather than a static web UI), **do not stop at unrendered React/HTML code** — deliver a real, playable `.mp4` file in `./out/<slug>.mp4`:
+
+1. **Select Rules & Design Direction**: Always load [rules/anti-ai-slop.md](rules/anti-ai-slop.md) plus the matching format rules (`cartoon-podcast-9x16.md`, `motion-choreography.md`, `explainer-3d-editorial.md`, `audio-aac-lipsync.md`).
+2. **Build Audio & Timing First**:
+   - If the user provides an `.mp3`/`.wav`, measure its exact duration, extract word/beat timings, and compute a 30fps lip-sync RMS envelope (`rules/audio-aac-lipsync.md`).
+   - If no audio file is provided, generate voiceover audio first (e.g. `edge-tts` / available local TTS) or write a clean procedural BGM + SFX `48kHz` stereo `.wav` track so total duration and beat timestamps are locked before animation coding.
+3. **Scaffold & Render Deterministically**:
+   - **CLI / Remotion or Headless Canvas (`out/<slug>.mp4`)**: Scaffold a minimal workspace (`remotion` project or Python/Playwright frame renderer driven by `renderFrame(t)`), encode video + `48kHz` stereo AAC audio (`-c:v libx264 -pix_fmt yuv420p -c:a aac -ar 48000 -movflags +faststart`), and export directly to `./out/<slug>.mp4`.
+   - **Interactive Browser Tool**: If the user explicitly asks for a browser-based video generator UI, implement `rules/browser-webcodecs-mp4.md` (`WebCodecs` + `mp4-muxer`) and verify a real exported `.mp4`.
+4. **Run Mandatory QA Before Replying**: Follow [rules/visual-qa-checklist.md](rules/visual-qa-checklist.md) — inspect opening (`~1s`), midpoint (`~50%`), and closing (`~85%`) rendered frames plus `ffprobe` stream info (confirming H.264 video + AAC 48kHz audio), fix any clipping/overlap/slop, then report the final `.mp4` path to the user.
