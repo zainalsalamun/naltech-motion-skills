@@ -101,19 +101,17 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 
 ---
 
-## Source Code & Ekosistem Repo (Siap Dikembangkan dengan Codex / Antigravity)
+## Source Code Terbuka (Siap Dikembangkan dengan Codex / Antigravity)
 
-Ingin menyuruh **OpenAI Codex**, **Claude Code**, **Antigravity**, atau **Cursor** mengembangkan fitur baru, karakter baru, atau template video tambahan? Gunakan daftar source code di bawah ini:
+Ingin menyuruh **OpenAI Codex**, **Claude Code**, **Antigravity**, atau **Cursor** mengembangkan fitur baru, karakter baru, atau template video tambahan? Gunakan daftar source code publik di bawah ini:
 
 | Komponen / Proyek | Source Code & Lokasi | Fungsi Utama |
 |---|---|---|
 | **Agent Skill & 9 Modul Aturan (MIT)** | [`skills/naltech-motion-skills/`](skills/naltech-motion-skills/) · [Repo Utama](https://github.com/zainalsalamun/naltech-motion-skills) | Router `SKILL.md`, Anti-AI-Slop, Idea-to-Script, Character Rig V2, Audio 48kHz & WebCodecs |
 | **Starter HTML Canvas + JSON** | [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) · [`examples/`](examples/) | Engine 1-file HTML Canvas + WebCodecs MP4 & 3 skema JSON siap modifikasi |
 | **Web Studio (`animasi.naltech.web.id`)** | [`zainalsalamun/animasi-naltech`](https://github.com/zainalsalamun/animasi-naltech) | Aplikasi studio animasi Next.js/browser dengan export MP4 lokal |
-| **Kartun Podcast & Character Rig V2** | [`zainalsalamun/nalaton-studio`](https://github.com/zainalsalamun/nalaton-studio) | Engine Remotion Kartun Podcast 9:16 + Storybook Editorial V2 |
-| **Kartun 3D Diorama (Three.js)** | [`zainalsalamun/nalatoon-3d-shorts`](https://github.com/zainalsalamun/nalatoon-3d-shorts) | Video pendek cerita 3D diorama & subak/edukasi Three.js + Remotion |
-| **Explainer Berita & Tech 3D** | [`zainalsalamun/nalatoon-motion-3d`](https://github.com/zainalsalamun/nalatoon-motion-3d) · [`3d-editorial-explainer-kit`](https://github.com/zainalsalamun/3d-editorial-explainer-kit) | Panggung 3D editorial, timeline, dan lower-third berita teknologi |
-| **SaaS Launch & Cinema Motion** | [`zainalsalamun/saas-launch-video-kit`](https://github.com/zainalsalamun/saas-launch-video-kit) · [`gsap-cinema-motion-kit`](https://github.com/zainalsalamun/gsap-cinema-motion-kit) | Video promo produk SaaS (terminal + metrik) & GSAP motion kit |
+| **Explainer Berita & Tech 3D** | [`zainalsalamun/nalatoon-motion-3d`](https://github.com/zainalsalamun/nalatoon-motion-3d) | Panggung 3D editorial & video explainer berita teknologi |
+| **Kit Produksi Lengkap (Remotion Rig V2 / 3D / Linter)** | [Lihat Kit di Lynk](#kit-untuk-proyek-khusus) | Paket production kit terpisah (Kartun Podcast Rig V2, Kartun 3D Diorama, Remotion Motion Pro) |
 
 ### Contoh Prompt untuk Menyuruh Codex Mengembangkan Skill / Source Code Ini
 ```text
