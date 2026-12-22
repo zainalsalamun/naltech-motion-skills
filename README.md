@@ -84,12 +84,44 @@ Semua preview di bawah ini adalah hasil render nyata (`MP4 H.264 + Audio AAC 48k
 
 ![Storyboard Explainer 3D Editorial](docs/showcase/02-explainer-3d-storyboard.png)
 
+### Storyboard Hasil 04 — Showcase 5 Gaya Video Sekaligus (Diorama 3D, Berita Tech 3D, Coding, Podcast & SaaS)
+
+![Storyboard Showcase 5 Gaya Video](docs/showcase/04-showcase-5-styles-storyboard.png)
+
+### Storyboard Hasil 05 — Storybook Editorial Character Rig V2 (v1.3.0)
+
+![Storyboard Storybook Editorial Rig V2](docs/showcase/05-storybook-rig-v2-storyboard.png)
+
 ### File Contoh Output `.MP4` (Lengkap Audio / Voiceover + SFX) & Demo Interaktif
 - **Rangkuman 5 Gaya Video + Repo Outro (34d · 3D Diorama, Berita Tech 3D, Coding Motion, Kartun Komedi Podcast &amp; SaaS Launch):** [`examples/outputs/showcase-rangkuman-9x16.mp4`](examples/outputs/showcase-rangkuman-9x16.mp4) (`3.0 MB`)
 - **Kartun Podcast 9:16 (33d · Suara Podcast Asli + SFX + Lip-Sync):** [`examples/outputs/kartun-podcast-9x16.mp4`](examples/outputs/kartun-podcast-9x16.mp4) (`2.2 MB`)
 - **Kinetic Motion Pro 9:16 (12d · Editorial Type, 3D Terminal &amp; Voiceover ID):** [`examples/outputs/motion-pro-9x16.mp4`](examples/outputs/motion-pro-9x16.mp4) (`1.4 MB`)
 - **Explainer 3D Editorial 16:9 (29d · Three.js 3D + Bass/Whoosh SFX):** [`examples/outputs/explainer-3d-16x9.mp4`](examples/outputs/explainer-3d-16x9.mp4) (`2.6 MB`)
 - **Demo 1-File HTML Canvas Siap Buka di Browser:** [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) (double-click langsung di Chrome/Safari tanpa install dependency!)
+
+---
+
+## Source Code & Ekosistem Repo (Siap Dikembangkan dengan Codex / Antigravity)
+
+Ingin menyuruh **OpenAI Codex**, **Claude Code**, **Antigravity**, atau **Cursor** mengembangkan fitur baru, karakter baru, atau template video tambahan? Gunakan daftar source code di bawah ini:
+
+| Komponen / Proyek | Source Code & Lokasi | Fungsi Utama |
+|---|---|---|
+| **Agent Skill & 9 Modul Aturan (MIT)** | [`skills/naltech-motion-skills/`](skills/naltech-motion-skills/) · [Repo Utama](https://github.com/zainalsalamun/naltech-motion-skills) | Router `SKILL.md`, Anti-AI-Slop, Idea-to-Script, Character Rig V2, Audio 48kHz & WebCodecs |
+| **Starter HTML Canvas + JSON** | [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) · [`examples/`](examples/) | Engine 1-file HTML Canvas + WebCodecs MP4 & 3 skema JSON siap modifikasi |
+| **Web Studio (`animasi.naltech.web.id`)** | [`zainalsalamun/animasi-naltech`](https://github.com/zainalsalamun/animasi-naltech) | Aplikasi studio animasi Next.js/browser dengan export MP4 lokal |
+| **Kartun Podcast & Character Rig V2** | [`zainalsalamun/nalaton-studio`](https://github.com/zainalsalamun/nalaton-studio) | Engine Remotion Kartun Podcast 9:16 + Storybook Editorial V2 |
+| **Kartun 3D Diorama (Three.js)** | [`zainalsalamun/nalatoon-3d-shorts`](https://github.com/zainalsalamun/nalatoon-3d-shorts) | Video pendek cerita 3D diorama & subak/edukasi Three.js + Remotion |
+| **Explainer Berita & Tech 3D** | [`zainalsalamun/nalatoon-motion-3d`](https://github.com/zainalsalamun/nalatoon-motion-3d) · [`3d-editorial-explainer-kit`](https://github.com/zainalsalamun/3d-editorial-explainer-kit) | Panggung 3D editorial, timeline, dan lower-third berita teknologi |
+| **SaaS Launch & Cinema Motion** | [`zainalsalamun/saas-launch-video-kit`](https://github.com/zainalsalamun/saas-launch-video-kit) · [`gsap-cinema-motion-kit`](https://github.com/zainalsalamun/gsap-cinema-motion-kit) | Video promo produk SaaS (terminal + metrik) & GSAP motion kit |
+
+### Contoh Prompt untuk Menyuruh Codex Mengembangkan Skill / Source Code Ini
+```text
+Clone/buka repo https://github.com/zainalsalamun/naltech-motion-skills.
+Pelajari skills/naltech-motion-skills/SKILL.md, rules/cartoon-character-rig-v2.md, dan rules/anti-ai-slop.md.
+Tambahkan [preset karakter baru / template scene baru / efek transisi baru] tanpa melanggar standar Anti-AI-Slop,
+lalu buatkan 1 video contoh MP4 di ./out/test-fitur-baru.mp4 dan update README.md beserta screenshot hasilnya.
+```
 
 ---
 
