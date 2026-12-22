@@ -32,6 +32,12 @@ export function extractAmplitudeEnvelope(buffer: AudioBuffer, fps = 30): Float32
 }
 ```
 
-## 4. Companion Exports (`.WAV` & `.SRT`)
+## 4. Zero-Swap Speaker Attribution & Silent-Mouth Lock (Multi-Speaker Clips)
+When animating 2–4 cartoon podcast speakers from a real audio clip:
+- **Listen & Verify Before Coding**: Listen directly to the exported audio (in 10–15s slices for clips >25s) and write a second-by-second **Speaker Cue Sheet** (`start–end: [speaker] | laugh: [...] | text`) so ZERO lines are attributed to the wrong host.
+- **Single Source of Truth**: Feed the exact same `TRANSCRIPT` array into BOTH the bottom captions speaker pill AND `getCharacterVoiceState(frame, fps, speakerId, transcript, rmsEnvelope)`.
+- **Strict Silent-Mouth Lock**: Return `{ speaking: false, laughing: false, mouthOpen: 0 }` for every character who is neither `chunk.speaker`, in `chunk.coSpeakers`, nor in `chunk.laughingSpeakers`. Silent characters react with eyes, brows, and subtle nods while keeping their mouths cleanly closed.
+
+## 5. Companion Exports (`.WAV` & `.SRT`)
 - Provide a 1-click PCM 16-bit `.WAV` exporter for creators who want to fine-tune audio in CapCut/Premiere.
 - Generate valid `.SRT` subtitles directly from beat start/end timestamps (`HH:MM:SS,mmm --> HH:MM:SS,mmm`).

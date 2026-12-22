@@ -12,7 +12,7 @@ Gratis 100% (lisensi MIT) dan kompatibel dengan **Claude Code**, **Cursor**, **A
 
 | Pilihan | Cocok kalau kamu ingin… | Yang kamu dapat |
 | --- | --- | --- |
-| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 8 modul (termasuk Anti-AI-Slop & Idea-to-Script), demo HTML, 3 contoh JSON dan 4 video referensi. Kode berlisensi MIT. |
+| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 9 modul (termasuk Anti-AI-Slop, Idea-to-Script & Character Rig V2), demo HTML, 3 contoh JSON dan 4 video referensi. Kode berlisensi MIT. |
 | [Studio web gratis](https://animasi.naltech.web.id) | Mencoba editor visual tanpa menyiapkan proyek kode | 3 ekspor untuk mencoba alur kerja di browser. |
 | **Studio Pro Lifetime** | Membuat video rutin dengan identitas brand sendiri | Ekspor MP4 Full HD tanpa batas dan tanpa watermark, plus Brand Kit. **Rp29.000 sekali bayar.** |
 
@@ -105,7 +105,8 @@ skills/
         ├── anti-ai-slop.md                # Wajib: palet Swiss Editorial, bebas neon slop & anti-PPT
         ├── idea-to-script.md              # Mode Anti-Puyeng: 1 topik -> 3 ide cerita + JSON anti-gacha
         ├── motion-choreography.md         # Easing, spring physics, 6 template kinetic, anti-slop
-        ├── cartoon-podcast-9x16.md        # Safe-zone 9:16, rig karakter, 4 viseme lip-sync, cutaway
+        ├── cartoon-podcast-9x16.md        # Safe-zone 9:16, meja studio krem, cutaway full-bleed, lip-sync
+        ├── cartoon-character-rig-v2.md    # BARU (v1.3): Rig karakter Storybook Editorial V2 (desk + full-body, tangan 4 jari, silent-mouth lock)
         ├── explainer-3d-editorial.md      # Panggung Monolith, Timeline, Compare & lower-third
         ├── audio-aac-lipsync.md           # Mixing 48kHz stereo, BGM/SFX procedural, RMS envelope, SRT
         ├── browser-webcodecs-mp4.md       # Pipeline export MP4 lokal (WebCodecs + mp4-muxer)
@@ -117,11 +118,40 @@ skills/
 | [`anti-ai-slop.md`](skills/naltech-motion-skills/rules/anti-ai-slop.md) | **Wajib di semua format:** larangan gradasi neon cyan/ungu, palet Swiss Editorial, kontras AA, & gaya bahasa natural |
 | [`idea-to-script.md`](skills/naltech-motion-skills/rules/idea-to-script.md) | **Saat buntu ide cerita:** ubah 1 kalimat topik mentah jadi 3 opsi cerita, naskah padat, & beat JSON anti-gagal |
 | [`motion-choreography.md`](skills/naltech-motion-skills/rules/motion-choreography.md) | Kurva gerak (`easeOutExpo`, `easeOutBack`), stagger hierarchy, dan 6 template promo/edukasi |
-| [`cartoon-podcast-9x16.md`](skills/naltech-motion-skills/rules/cartoon-podcast-9x16.md) | Koordinat safe-zone TikTok/Reels, karakter vektor modular, dan pemetaan mulut lip-sync 30fps |
+| [`cartoon-podcast-9x16.md`](skills/naltech-motion-skills/rules/cartoon-podcast-9x16.md) | Koordinat safe-zone TikTok/Reels, meja studio krem, cutaway full-bleed, Frame-0 cover & lip-sync 30fps |
+| [`cartoon-character-rig-v2.md`](skills/naltech-motion-skills/rules/cartoon-character-rig-v2.md) | **BARU (v1.3):** Blueprint karakter **Storybook Editorial V2** — kepala rounded-bean, mata almond + arah lirikan, outfit detail (hoodie/jaket/polo), pose tangan 4 jari (`rubEye`, `giggleCover`, `hipPoint`), full-body cutaway & zero-swap silent-mouth lock |
 | [`explainer-3d-editorial.md`](skills/naltech-motion-skills/rules/explainer-3d-editorial.md) | Panggung perspektif 3D editorial, parallax ringan, dan broadcast lower-third |
 | [`audio-aac-lipsync.md`](skills/naltech-motion-skills/rules/audio-aac-lipsync.md) | `OfflineAudioContext` 48kHz, chunking `1024`-sample AAC, ekstraksi RMS lip-sync, `.WAV` & `.SRT` |
 | [`browser-webcodecs-mp4.md`](skills/naltech-motion-skills/rules/browser-webcodecs-mp4.md) | Encoding H.264 AVC lokal di browser + fallback otomatis WebM `MediaRecorder` |
 | [`visual-qa-checklist.md`](skills/naltech-motion-skills/rules/visual-qa-checklist.md) | Checklist inspeksi keyframe (`1s`, `50%`, `85%`) & verifikasi stream video/audio |
+
+---
+
+## Panduan Belajar untuk Pemula (Belum Pernah Ngoding? Mulai di Sini)
+
+Tenang, kamu **tidak harus jago ngoding** untuk belajar dan menghasilkan video dari skill ini. Kamu tidak menulis kode dari nol — yang menulis dan memperbaiki kode adalah **AI Agent**, kamu cukup mengarahkan pakai bahasa Indonesia biasa.
+
+### Pilih Level Belajarmu (Urut dari Paling Santai)
+
+| Level | Target Belajar | Yang Perlu Dilakukan |
+|---|---|---|
+| **Level 1 · Tanpa Terminal (2 Menit)** | Paham konsep dasar: teks & JSON berubah jadi animasi + audio di browser | Download/clone repo, klik dua kali [`examples/demo-motion-starter.html`](examples/demo-motion-starter.html) di Chrome/Edge, atau langsung coba versi web siap klik di [animasi.naltech.web.id](https://animasi.naltech.web.id). |
+| **Level 2 · Latihan Video Pertama (5 Menit)** | Bisa menyuruh AI membuat 1 video `.mp4` utuh dari 1 kalimat topik | Pasang Node.js + FFmpeg, jalankan `npx skills add zainalsalamun/naltech-motion-skills`, lalu pakai **Prompt #0 (Mode Anti-Puyeng)** di bawah. |
+| **Level 3 · Paham Dapur & Oprek Desain** | Mengerti aturan anti-AI-slop, timing beat, lip-sync, dan berani ubah-ubah template | Baca 1 file contoh di [`examples/`](examples/) (`.json`), lalu baca aturan singkat di [`rules/anti-ai-slop.md`](skills/naltech-motion-skills/rules/anti-ai-slop.md) dan [`rules/idea-to-script.md`](skills/naltech-motion-skills/rules/idea-to-script.md). |
+
+### Kamus Mini untuk Pemula (Biar Nggak Bingung Istilah)
+- **Terminal / Command Prompt:** Aplikasi teks untuk menjalankan perintah install (di Mac bernama *Terminal*, di Windows gunakan *PowerShell* atau *Command Prompt*).
+- **Node.js (`npx`):** Mesin kecil agar komputer bisa menjalankan perintah `npx skills add ...` dan tools animasi berbasis JavaScript/Remotion. Download resmi di [nodejs.org](https://nodejs.org) (pilih tombol **LTS**).
+- **FFmpeg:** Alat gratis di balik layar yang dipakai AI untuk menggabungkan gambar frame + suara menjadi file `.mp4`.
+- **AI Coding Agent:** Asisten AI yang bisa membuka folder dan menjalankan render untukmu (seperti **Antigravity IDE**, **Cursor**, **Claude Code**, atau **OpenAI Codex**).
+- **Folder `./out/`:** Folder otomatis di dalam proyekmu tempat file hasil akhir `.mp4` disimpan.
+
+### Tips Pemula Kalau Muncul Error di Terminal
+Kalau tiba-tiba muncul tulisan merah (*error*) saat mencoba render, **jangan dihapus atau ngulang dari nol**. Cukup copy pesan error-nya ke chat AI agent dan ketik:
+```text
+Muncul error ini saat render: "[paste pesan error di sini]".
+Tolong cek penyebabnya, perbaiki langsung, dan coba render ulang ke ./out/video-jadi.mp4.
+```
 
 ---
 
@@ -185,19 +215,20 @@ Tolong kerjakan otomatis dari nol sampai jadi video MP4:
 ```
 *(Kalau ingin memilih idenya dulu sebelum dirender, ganti langkah 1 menjadi: "Tampilkan 3 ide ceritanya dulu dalam 3 kalimat, tunggu saya pilih nomor 1/2/3 sebelum render ke MP4".)*
 
-### 1. Kartun Podcast 9:16 (Pakai File Audio Sendiri)
-> Cocok kalau kamu sudah punya potongan audio podcast (`podcast.mp3` / `podcast.wav`) di folder proyek.
+### 1. Kartun Podcast 9:16 — Gaya Storybook Editorial V2 (Pakai File Audio Sendiri)
+> Cocok kalau kamu sudah punya potongan audio podcast (`podcast.mp3` / `podcast.wav`) di folder proyek dan ingin karakter kartun detail bergaya editorial (duduk di meja studio + cutaway full-body).
 
 ```text
-Pakai skill naltech-motion-skills.
+Pakai skill naltech-motion-skills (wajib baca rules/cartoon-character-rig-v2.md, rules/cartoon-podcast-9x16.md, dan rules/anti-ai-slop.md).
 Buatkan video Kartun Podcast 9:16 (1080x1920, 30fps) dari file audio lokal "./[podcast.mp3]".
 
-Detail karakter & gaya:
-- 2 karakter kartun di meja podcast: Host kiri ([pria berkacamata & peci, hoodie obsidian]) dan Tamu kanan ([wanita berhijab / rambut bob, blazer kasual]).
-- Aktifkan lip-sync 4 level dari RMS envelope audio asli dan fokus zoom halus ke pembicara yang sedang bicara.
-- Tambahkan properti cutaway komik di area atas setiap pergantian ide (misalnya: [kopi es, grafik naik, dompet, laptop]).
-- Tambahkan caption kata-per-kata di safe-zone TikTok/Reels (y: 1260-1560) dan handle "@[username_kamu]".
-- Terapkan rules/anti-ai-slop.md, render sampai selesai menjadi "./out/kartun-podcast.mp4" (H.264 + AAC 48kHz), lalu cek frame awal, tengah, dan akhir.
+Detail karakter & gaya (Rig V2 Storybook Editorial):
+- 2–3 karakter kartun di meja podcast krem hangat: Host ([topi krem terbalik, hoodie merah]) dan Tamu ([kacamata kotak, jaket cokelat kerah suede + kaos putih / polo bergaris]).
+- Pakai mata almond ekspresif dengan arah lirikan antar pembicara, gesture tangan 4 jari (menunjuk, kucek mata, tutup mulut ketawa), serta efek komik (gloom, sweatdrop, bintang pusing, Zzz).
+- Aktifkan Zero-Swap Lip-Sync + Silent-Mouth Lock dari RMS envelope audio asli (hanya pembicara aktif yang mulutnya bergerak; pendengar tetap diam/tersenyum).
+- Masuk ke adegan cutaway full-body full-bleed (tanpa kotak border putih, kaki rapi di atas y=1295px) dengan stamp headline miring 1–3 kata di atas dan properti vektor kustom.
+- Tambahkan caption kata-per-kata di safe-zone TikTok/Reels (y: 1330-1560), Frame-0 cover thumbnail, dan handle "@[username_kamu]".
+- Render sampai selesai menjadi "./out/kartun-podcast.mp4" (H.264 + AAC 48kHz + faststart), cek 0 decode error, lalu periksa frame 0, awal, tengah, dan akhir.
 ```
 
 ### 2. Kartun Podcast 9:16 (Tanpa Rekaman — Auto Voiceover)

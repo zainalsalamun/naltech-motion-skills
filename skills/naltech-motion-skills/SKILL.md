@@ -3,7 +3,7 @@ name: naltech-motion-skills
 description: Open-source Agent Skill with built-in Anti-AI-Slop design standards for building cinematic motion graphics, 9:16 lip-sync cartoon podcast shorts, and 3D editorial explainer videos in code (Remotion, HTML Canvas, GSAP, Three.js, and local WebCodecs MP4 + AAC 48kHz audio export). Trigger whenever creating programmatic promo videos, animated podcast clips, kinetic typography reels, or browser-rendered MP4 video tools.
 metadata:
   author: zainalsalamun
-  version: "1.2.0"
+  version: "1.3.0"
   homepage: "https://animasi.naltech.web.id"
   compatibility: "Claude Code, OpenAI Codex, Antigravity, Cursor"
 ---
@@ -30,7 +30,8 @@ Read only the rule files relevant to the current task:
 | **MANDATORY (All tasks):** Anti-AI-Slop palette, typography, motion & copywriting standards | [rules/anti-ai-slop.md](rules/anti-ai-slop.md) |
 | **Blank-page / no-script topics:** 1 topic -> 3 story angles -> locked beat JSON (zero gacha) | [rules/idea-to-script.md](rules/idea-to-script.md) |
 | Kinetic motion graphics, spring physics, beat-sync, avoiding slide-deck slop | [rules/motion-choreography.md](rules/motion-choreography.md) |
-| 9:16 Cartoon Podcast shorts, safe-zones, character rigs, comic cutaway props | [rules/cartoon-podcast-9x16.md](rules/cartoon-podcast-9x16.md) |
+| 9:16 Cartoon Podcast shorts, safe-zones, studio desk, full-bleed cutaways & Frame-0 cover | [rules/cartoon-podcast-9x16.md](rules/cartoon-podcast-9x16.md) |
+| **NEW (v1.3):** Storybook Editorial Character Rig V2 (bean-head, almond eyes, outfits, 4-finger hands, full-body cutaways & zero-swap silent-mouth lock) | [rules/cartoon-character-rig-v2.md](rules/cartoon-character-rig-v2.md) |
 | 3D Editorial Explainer stages (Monolith, Timeline, Comparison, lower-third) | [rules/explainer-3d-editorial.md](rules/explainer-3d-editorial.md) |
 | Audio synthesis, 48kHz stereo mixing, RMS lip-sync envelopes, `.WAV` & `.SRT` | [rules/audio-aac-lipsync.md](rules/audio-aac-lipsync.md) |
 | Zero-server browser MP4 rendering (`WebCodecs` + `mp4-muxer` + WebM fallback) | [rules/browser-webcodecs-mp4.md](rules/browser-webcodecs-mp4.md) |
@@ -48,7 +49,7 @@ Read only the rule files relevant to the current task:
 
 When the user asks you to create a video (rather than a static web UI), **do not stop at unrendered React/HTML code** — deliver a real, playable `.mp4` file in `./out/<slug>.mp4`:
 
-1. **Select Rules & Design Direction**: Always load [rules/anti-ai-slop.md](rules/anti-ai-slop.md). If the user has only a rough topic or feels stuck on ideas/prompts, load [rules/idea-to-script.md](rules/idea-to-script.md) first to generate 3 story angles and lock a beat JSON before loading the matching format rules (`cartoon-podcast-9x16.md`, `motion-choreography.md`, `explainer-3d-editorial.md`, `audio-aac-lipsync.md`).
+1. **Select Rules & Design Direction**: Always load [rules/anti-ai-slop.md](rules/anti-ai-slop.md). If the user has only a rough topic or feels stuck on ideas/prompts, load [rules/idea-to-script.md](rules/idea-to-script.md) first to generate 3 story angles and lock a beat JSON before loading the matching format rules (`cartoon-podcast-9x16.md` + `cartoon-character-rig-v2.md`, `motion-choreography.md`, `explainer-3d-editorial.md`, `audio-aac-lipsync.md`).
 2. **Build Audio & Timing First**:
    - If the user provides an `.mp3`/`.wav`, measure its exact duration, extract word/beat timings, and compute a 30fps lip-sync RMS envelope (`rules/audio-aac-lipsync.md`).
    - If no audio file is provided, generate voiceover audio first (e.g. `edge-tts` / available local TTS) or write a clean procedural BGM + SFX `48kHz` stereo `.wav` track so total duration and beat timestamps are locked before animation coding.
