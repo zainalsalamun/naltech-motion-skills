@@ -3,7 +3,7 @@ name: naltech-motion-skills
 description: Open-source Agent Skill with built-in Anti-AI-Slop design standards for building cinematic motion graphics, 9:16 lip-sync cartoon podcast shorts, and 3D editorial explainer videos in code (Remotion, HTML Canvas, GSAP, Three.js, and local WebCodecs MP4 + AAC 48kHz audio export). Trigger whenever creating programmatic promo videos, animated podcast clips, kinetic typography reels, or browser-rendered MP4 video tools.
 metadata:
   author: zainalsalamun
-  version: "1.1.0"
+  version: "1.2.0"
   homepage: "https://animasi.naltech.web.id"
   compatibility: "Claude Code, OpenAI Codex, Antigravity, Cursor"
 ---
@@ -15,6 +15,7 @@ Build real, broadcast-grade programmatic videos in code without After Effects an
 ## When to Use This Skill
 
 Use this skill when the user asks to:
+- Turn a **rough 1-sentence topic or content struggle** (no script/prompt yet) into 3 story angles, a locked storyboard, and a ready `.mp4` video.
 - Build a **9:16 vertical cartoon podcast clip** with expressive characters, audio lip-sync, cutaway props, and word-highlighted captions.
 - Build a **kinetic typography / product promo motion graphic** (`9:16`, `16:9`, or `1:1`) that moves like edited cinema rather than a PowerPoint slide deck.
 - Build a **3D editorial explainer video** (perspective monoliths, timeline pillars, side-by-side comparisons, lower-thirds) using Canvas 2D perspective or Three.js / Remotion.
@@ -27,6 +28,7 @@ Read only the rule files relevant to the current task:
 | Task / Format | Rule File to Load |
 |---|---|
 | **MANDATORY (All tasks):** Anti-AI-Slop palette, typography, motion & copywriting standards | [rules/anti-ai-slop.md](rules/anti-ai-slop.md) |
+| **Blank-page / no-script topics:** 1 topic -> 3 story angles -> locked beat JSON (zero gacha) | [rules/idea-to-script.md](rules/idea-to-script.md) |
 | Kinetic motion graphics, spring physics, beat-sync, avoiding slide-deck slop | [rules/motion-choreography.md](rules/motion-choreography.md) |
 | 9:16 Cartoon Podcast shorts, safe-zones, character rigs, comic cutaway props | [rules/cartoon-podcast-9x16.md](rules/cartoon-podcast-9x16.md) |
 | 3D Editorial Explainer stages (Monolith, Timeline, Comparison, lower-third) | [rules/explainer-3d-editorial.md](rules/explainer-3d-editorial.md) |
@@ -46,7 +48,7 @@ Read only the rule files relevant to the current task:
 
 When the user asks you to create a video (rather than a static web UI), **do not stop at unrendered React/HTML code** — deliver a real, playable `.mp4` file in `./out/<slug>.mp4`:
 
-1. **Select Rules & Design Direction**: Always load [rules/anti-ai-slop.md](rules/anti-ai-slop.md) plus the matching format rules (`cartoon-podcast-9x16.md`, `motion-choreography.md`, `explainer-3d-editorial.md`, `audio-aac-lipsync.md`).
+1. **Select Rules & Design Direction**: Always load [rules/anti-ai-slop.md](rules/anti-ai-slop.md). If the user has only a rough topic or feels stuck on ideas/prompts, load [rules/idea-to-script.md](rules/idea-to-script.md) first to generate 3 story angles and lock a beat JSON before loading the matching format rules (`cartoon-podcast-9x16.md`, `motion-choreography.md`, `explainer-3d-editorial.md`, `audio-aac-lipsync.md`).
 2. **Build Audio & Timing First**:
    - If the user provides an `.mp3`/`.wav`, measure its exact duration, extract word/beat timings, and compute a 30fps lip-sync RMS envelope (`rules/audio-aac-lipsync.md`).
    - If no audio file is provided, generate voiceover audio first (e.g. `edge-tts` / available local TTS) or write a clean procedural BGM + SFX `48kHz` stereo `.wav` track so total duration and beat timestamps are locked before animation coding.

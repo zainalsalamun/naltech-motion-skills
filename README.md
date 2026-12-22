@@ -12,7 +12,7 @@ Gratis 100% (lisensi MIT) dan kompatibel dengan **Claude Code**, **Cursor**, **A
 
 | Pilihan | Cocok kalau kamu ingin… | Yang kamu dapat |
 | --- | --- | --- |
-| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 7 modul (termasuk Anti-AI-Slop), demo HTML, 3 contoh JSON dan 3 video referensi. Kode berlisensi MIT. |
+| Motion Skills Free | Belajar atau membuat animasi dengan coding agent | 8 modul (termasuk Anti-AI-Slop & Idea-to-Script), demo HTML, 3 contoh JSON dan 4 video referensi. Kode berlisensi MIT. |
 | [Studio web gratis](https://animasi.naltech.web.id) | Mencoba editor visual tanpa menyiapkan proyek kode | 3 ekspor untuk mencoba alur kerja di browser. |
 | **Studio Pro Lifetime** | Membuat video rutin dengan identitas brand sendiri | Ekspor MP4 Full HD tanpa batas dan tanpa watermark, plus Brand Kit. **Rp29.000 sekali bayar.** |
 
@@ -103,6 +103,7 @@ skills/
     ├── SKILL.md                           # Entry point & router aturan
     └── rules/
         ├── anti-ai-slop.md                # Wajib: palet Swiss Editorial, bebas neon slop & anti-PPT
+        ├── idea-to-script.md              # Mode Anti-Puyeng: 1 topik -> 3 ide cerita + JSON anti-gacha
         ├── motion-choreography.md         # Easing, spring physics, 6 template kinetic, anti-slop
         ├── cartoon-podcast-9x16.md        # Safe-zone 9:16, rig karakter, 4 viseme lip-sync, cutaway
         ├── explainer-3d-editorial.md      # Panggung Monolith, Timeline, Compare & lower-third
@@ -114,6 +115,7 @@ skills/
 | Rule File | Fokus Utama |
 |---|---|
 | [`anti-ai-slop.md`](skills/naltech-motion-skills/rules/anti-ai-slop.md) | **Wajib di semua format:** larangan gradasi neon cyan/ungu, palet Swiss Editorial, kontras AA, & gaya bahasa natural |
+| [`idea-to-script.md`](skills/naltech-motion-skills/rules/idea-to-script.md) | **Saat buntu ide cerita:** ubah 1 kalimat topik mentah jadi 3 opsi cerita, naskah padat, & beat JSON anti-gagal |
 | [`motion-choreography.md`](skills/naltech-motion-skills/rules/motion-choreography.md) | Kurva gerak (`easeOutExpo`, `easeOutBack`), stagger hierarchy, dan 6 template promo/edukasi |
 | [`cartoon-podcast-9x16.md`](skills/naltech-motion-skills/rules/cartoon-podcast-9x16.md) | Koordinat safe-zone TikTok/Reels, karakter vektor modular, dan pemetaan mulut lip-sync 30fps |
 | [`explainer-3d-editorial.md`](skills/naltech-motion-skills/rules/explainer-3d-editorial.md) | Panggung perspektif 3D editorial, parallax ringan, dan broadcast lower-third |
@@ -168,6 +170,20 @@ lalu render ulang ke out/video-v2.mp4.
 ## Prompt Siap Pakai (Tinggal Copas)
 
 Setiap prompt di bawah sudah dirancang mengikuti standar **Anti-AI-Slop** dan memaksa agent mengeluarkan file `.mp4` siap upload.
+
+### 0. Mode Anti-Puyeng: Buntu Ide Cerita & Prompt? (Cukup 1 Kalimat Topik!)
+> Cocok kalau kamu benar-benar belum punya naskah, belum tahu formatnya, dan tidak mau pusing merangkai prompt panjang atau takut gagal.
+
+```text
+Pakai skill naltech-motion-skills (wajib baca rules/idea-to-script.md dan rules/anti-ai-slop.md).
+Saya belum punya naskah atau konsep. Topik mentah saya cuma ini: "[tulis 1 kalimat topikmu, misal: kenapa gaji freelancer sering cepat habis]".
+
+Tolong kerjakan otomatis dari nol sampai jadi video MP4:
+1. Buatkan 3 sudut ide cerita singkat (Hook Kontra, Komedi 2 Host, dan Explainer Metrik), lalu langsung PILIHKAN 1 yang paling kuat dan cocok.
+2. Pecah jadi naskah padat maksimal 10 kata per ketukan (bahasa natural, nol kalimat template AI) dan kunci durasi audio voiceover/BGM/SFX 48kHz terlebih dahulu supaya tidak gacha/meleset.
+3. Render langsung menjadi "./out/video-jadi.mp4" (9:16, 30fps) dan cek 3 frame kuncinya sebelum selesai.
+```
+*(Kalau ingin memilih idenya dulu sebelum dirender, ganti langkah 1 menjadi: "Tampilkan 3 ide ceritanya dulu dalam 3 kalimat, tunggu saya pilih nomor 1/2/3 sebelum render ke MP4".)*
 
 ### 1. Kartun Podcast 9:16 (Pakai File Audio Sendiri)
 > Cocok kalau kamu sudah punya potongan audio podcast (`podcast.mp3` / `podcast.wav`) di folder proyek.
